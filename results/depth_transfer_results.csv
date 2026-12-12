@@ -1,0 +1,4 @@
+source,method,correct_pairs,total_pairs
+Historical NYU validation,depth,30870,32938
+Historical NYU validation,rank,26138,32938
+Historical NYU validation,vertical,24386,32938

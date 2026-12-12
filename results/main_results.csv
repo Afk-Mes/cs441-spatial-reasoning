@@ -1,0 +1,24 @@
+key,method,correct,total,accuracy_pct
+prior,Question prior,677,1522,44.480946
+U,Uniform category prior,1398,1522,91.852825
+B1,Supervised hard label,1484,1522,97.503285
+B2,Calibrated category distribution,1483,1522,97.437582
+B3,Local context,1482,1522,97.371879
+B4,Global and local context,1479,1522,97.17477
+rank,Calibrated distribution + learned depth ranking,1495,1522,98.226018
+B5,Global and local context + learned depth ranking,1491,1522,97.963206
+B7,Top-3 compressed representation,1485,1522,97.568988
+vertical,Vertical position,1492,1522,98.028909
+flat,Constant depth,1074,1522,70.565046
+shuffle,Shuffled depth,1040,1522,68.331143
+size,Box area,1184,1522,77.792378
+uncal,Uncalibrated probabilities,1479,1522,97.17477
+random73,Random sampling 73,1482,1522,97.371879
+random149,Random sampling 149,1483,1522,97.437582
+random281,Random sampling 281,1484,1522,97.503285
+fixed73,Fixed sampling 73,1483,1522,97.437582
+fixed149,Fixed sampling 149,1483,1522,97.437582
+fixed281,Fixed sampling 281,1484,1522,97.503285
+adaptive73,Adaptive sampling 73,1482,1522,97.371879
+adaptive149,Adaptive sampling 149,1484,1522,97.503285
+adaptive281,Adaptive sampling 281,1484,1522,97.503285

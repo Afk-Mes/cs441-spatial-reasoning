@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "resolution": 256,
+  "samples": 4,
+  "families": {
+    "A": 7,
+    "B": 10,
+    "C": 7
+  },
+  "split_families": {
+    "development": 16,
+    "validation": 4,
+    "test": 4
+  },
+  "min_pixels": 90,
+  "min_visibility": 0.62,
+  "min_depth_gap_m": 0.32,
+  "min_screen_gap_px": 15,
+  "renders_per_family": 2,
+  "max_disk_fraction": 0.75
+}
